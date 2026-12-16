@@ -4,7 +4,7 @@ Figma のカスタムスキル登録機能に登録して、チャットから�
 
 > *English README: see [README.md](README.md).*
 
-> **有料講座について**: このスキルは有料講座「[KMRVID Figma Skills](https://kmrvid-claude-skills.gaspanik.workers.dev/figma/)」に収録されている40スキルの1つと同一内容です（機能を削った軽量版ではありません）。全スキルカタログはこちら: [KMRVID Figma Skills README](https://fragrant-edam-563.notion.site/KMRVID-Figma-Skills-README-md-3ad5dae25dd280d69c12c69b277d90b6)
+> **有料講座について**: このスキルは有料講座「[KMRVID Figma Skills](https://kmrvidskills.dev/figma/)」に収録されている40スキルの1つと同一内容です（機能を削った軽量版ではありません）。全スキルカタログはこちら: [KMRVID Figma Skills README](https://fragrant-edam-563.notion.site/KMRVID-Figma-Skills-README-md-3ad5dae25dd280d69c12c69b277d90b6)
 
 > **有料講座のプレビュー**: 講座内の各種スキルを実際に動かしている様子は、こちらの[YouTube](https://www.youtube.com/@kmrvid/videos)や講座の[無料プレビュー](https://kmrvid.com/apps/ldt-course/course/6922c0ad336ff5545bbff61d/6a6b17c49dc4e0183716f605?locale=ja)（アカウント作成、ログイン不要）に掲載しております。
 
